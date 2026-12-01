@@ -1,8 +1,8 @@
 # Frample Backend
 
 REST API for **Frample**, a free marketplace where producers upload, stream and download music samples.
-Live link : [<link to frample-website>](https://www.frample.app)
-Frontend repo: [<link to frample-frontend>](https://github.com/safal-bhardwaj/frample-frontend)
+Live link : https://www.frample.app
+Frontend repo: https://github.com/safal-bhardwaj/frample-frontend
 
 ## Features
 
